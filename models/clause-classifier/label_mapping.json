@@ -1,0 +1,22 @@
+{
+  "label2id": {
+    "COMPENSATION": 0,
+    "CONFIDENTIALITY": 1,
+    "INDEMNITY": 2,
+    "INTELLECTUAL_PROPERTY": 3,
+    "LIABILITY_LIMITATION": 4,
+    "NON_SOLICITATION": 5,
+    "NO_CLAUSE_RELEVANT": 6,
+    "TERMINATION": 7
+  },
+  "id2label": {
+    "0": "COMPENSATION",
+    "1": "CONFIDENTIALITY",
+    "2": "INDEMNITY",
+    "3": "INTELLECTUAL_PROPERTY",
+    "4": "LIABILITY_LIMITATION",
+    "5": "NON_SOLICITATION",
+    "6": "NO_CLAUSE_RELEVANT",
+    "7": "TERMINATION"
+  }
+}
